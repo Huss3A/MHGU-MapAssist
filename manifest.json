@@ -1,0 +1,21 @@
+{
+  "manifest_version": 4,
+  "id": "katt404/mapassist",
+  "version": "1.1.0",
+  "name": "Map Assist",
+  "authors": ["Katt404"],
+  "description": "Quest map helper: monsters are always marked, the map is always visible, map markers show the monster's own icon with a skull when it can be captured, and gathering, mining, bug and fishing spots are shown with the game's item icons. Works with the monsters of MHGU Definitive Edition.",
+  "gamebananalink": "",
+  "github_link": "https://github.com/Huss3A/MHGU-MapAssist",
+  "category": "qol",
+  "targets": ["recomp"],
+  "requires": {
+    "katt404/katlib": ">=1.0",
+    "fexty12573/forge": { "version": ">=2.0.0", "targets": ["game"] }
+  },
+  "conflicts": {},
+  "load": {
+    "after": ["katt404/katlib"],
+    "before": []
+  }
+}
